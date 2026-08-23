@@ -1,0 +1,17 @@
+Step 13 - Text Classification using DistilBERT
+
+Code:
+
+from transformers import pipeline
+
+pipe = pipeline(
+    "text-classification",
+    model="distilbert/distilbert-base-uncased-finetuned-sst-2-english"
+)
+
+result = pipe("I love using Hugging Face models!")
+print(result)
+
+Output:
+
+[{'label': 'POSITIVE', 'score': 0.9992625117301941}]

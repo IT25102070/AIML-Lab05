@@ -1,0 +1,62 @@
+Exercise 2
+
+1. My favourite LLM is OpenAI GPT-5.6 Sol (max). According to the Artificial Analysis LLM Leaderboard, it currently has an Artificial Analysis Intelligence Index score of 61.
+
+
+2. I tried the following two LLMs:
+
+Model 1: Claude
+Model 2: Kimi
+
+3. Prompt 1:
+Explain machine learning to a beginner university student using a simple real-world example. Keep the answer under 150 words.
+
+Prompt 2:
+Explain the difference between supervised learning and unsupervised learning with one simple example for each.
+
+
+4. Model 1: Claude
+
+Prompt 01: Explain machine learning to a beginner university student using a simple real-world example. Keep the answer under 150 words.
+
+Response: Machine learning is a way of teaching computers to learn patterns from examples instead of giving them exact step-by-step instructions.
+
+**Example: Spam email filtering**
+
+Imagine you want a program that sorts spam from real emails. Instead of manually writing rules like "if it contains 'free money', mark as spam" (which spammers easily dodge), you show the computer thousands of emails already labeled "spam" or "not spam."
+
+The computer studies these examples and learns patterns on its own — maybe certain words, sender behaviors, or formatting show up more often in spam. Over time, it builds an internal "model" of what spam looks like.
+
+Then, when a new email arrives, the model predicts whether it's spam based on what it learned — without a human explicitly programming every rule.
+
+That's the core idea: **learning from data to make predictions**, rather than following fixed instructions. This same approach powers things like recommendation systems, voice assistants, and self-driving cars.
+
+
+Prompt 02: Explain the difference between supervised learning and unsupervised learning with one simple example for each.
+
+Response: Supervised learning uses labeled data — the computer learns from examples where the "correct answer" is already known, then applies that knowledge to new cases.
+
+Example: Teaching a model to predict house prices. You give it past data (size, location, number of rooms) along with the actual sale price for each house. It learns the relationship between features and price, then predicts prices for new houses.
+
+Unsupervised learning uses unlabeled data — there's no "correct answer" given. The computer finds hidden patterns or groupings on its own.
+
+Example: Customer segmentation for a store. You give the model purchase data for thousands of customers, with no predefined categories. It might discover natural groupings on its own — like "bargain hunters," "frequent buyers," and "occasional shoppers" — based on shared behavior patterns.
+
+Key difference:
+
+Supervised = learning with answers (predicting a known outcome)
+Unsupervised = learning without answers (discovering structure or patterns)
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Model 2: Kimi
+
+Prompt 01: Explain machine learning to a beginner university student using a simple real-world example. Keep the answer under 150 words
+
+Response: Imagine teaching a friend to recognize spam emails. Instead of listing every possible rule ("reject emails with 'free money'"), you show them thousands of emails already labeled as spam or not spam. Over time, they notice patterns—certain phrases, sender styles, formatting tricks—and learn to classify new emails on their own.
+
+Machine learning works exactly like that. A computer studies data, finds hidden patterns, and makes predictions without being explicitly programmed for every scenario. The more examples it sees, the better it gets. Netflix uses this to recommend shows, banks use it to detect fraud, and doctors use it to spot tumors in X-rays. The system essentially teaches itself from experience, just like your friend learning to spot spam.
+
+Prompt 02: Explain the difference between supervised learning and unsupervised learning with one simple example for each
+
+Response: Supervised learning is like teaching with an answer key. You show the computer thousands of photos labeled "apple" or "banana." By studying these paired examples, it learns to tell them apart on its own.
+Unsupervised learning is like sorting without instructions. You give the computer a basket of mixed fruits with no labels, and it groups them by similarities—round red things here, long yellow things there—discovering categories you never specified.

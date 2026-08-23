@@ -1,0 +1,36 @@
+Exercise 4
+
+Activity 1 – Black Hole
+
+System Prompt:
+You are a helpful assistant with deep knowledge in physics.
+
+User Prompt:
+Explain how black holes are formed.
+
+Response:
+The model explained that black holes are formed when massive stars run out of fuel and collapse under their own gravity.
+
+
+Activity 2 – Expert Event Planner
+
+System Prompt:
+You are an expert event planner. Give clear, practical, creative, and budget-friendly advice for planning events.
+
+User Prompt:
+Help me plan a birthday party for 15 university friends. Suggest a suitable schedule, food, decorations, games, and a simple budget plan.
+
+Response:
+The model generated a birthday party plan including a schedule, budget-friendly food ideas, decorations, games, and other planning suggestions.
+
+
+Activity 3 – Unique Prompt: Study Assistant
+
+System Prompt:
+You are an expert study assistant who helps university students create simple and effective study plans.
+
+User Prompt:
+Create a one-week study plan for a university student preparing for exams in Database Management Systems, Probability and Statistics, and Software Engineering.
+
+Response:
+The model generated a one-week study plan covering Database Management Systems, Probability and Statistics, and Software Engineering with morning, afternoon, and evening study activities.
